@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmacia Consuelo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">💊 Farmacia Consuelo</div>
+    <nav class="nav-links">
+      <a href="#">Inicio</a>
+      <a href="#">Productos</a>
+      <a href="#">Promociones</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Farmacia Consuelo</h1>
+    <p>Tu salud, nuestra prioridad</p>
+  </section>
+
+  <!-- FORMULARIOS -->
+  <section class="forms">
+
+    <div class="card">
+      <h3>Clientes</h3>
+      <label>Nombre</label>
+      <input type="text" id="clienteNombre" placeholder="Ej. Juan Pérez">
+      <label>Descripción</label>
+      <input type="text" id="clienteDescripcion" placeholder="Cliente frecuente o nuevo">
+      <button id="agregarCliente" class="btn-dark full">Agregar Cliente</button>
+
+      <table id="tablaClientes" class="tabla-farmacia">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Recetas</h3>
+      <label>Título</label>
+      <input type="text" id="recetaTitulo" placeholder="Paracetamol 500mg">
+      <label>Descripción</label>
+      <input type="text" id="recetaDescripcion" placeholder="Tomar cada 8 horas por 7 días">
+      <label>Cliente</label>
+      <select id="recetaCliente">
+        <option value="">Seleccione un cliente</option>
+      </select>
+      <button id="agregarReceta" class="btn-dark full">Agregar Receta</button>
+
+     
+    </div>
+ <table id="tablaRecetas" class="tabla-farmacia">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Título</th>
+            <th>Descripción</th>
+            <th>Cliente</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+  </section>
+
+  <!-- PLANES -->
+  <section class="planes">
+    <h2>Planes de Suscripción</h2>
+    <div class="plan-cards">
+
+      <div class="plan">
+        <h4>Plan Básico</h4>
+        <p class="price">Bs 50 <span>/ mes</span></p>
+        <ul>
+          <li>Descuento en medicamentos</li>
+          <li>Atención básica</li>
+          <li>Entrega gratuita</li>
+          <li>Recetas digitales</li>
+          <li>Soporte por WhatsApp</li>
+        </ul>
+        <button class="btn-dark">Elegir</button>
+      </div>
+
+      <div class="plan">
+        <h4>Plan Premium</h4>
+        <p class="price">Bs 90 <span>/ mes</span></p>
+        <ul>
+          <li>Consultas médicas gratis</li>
+          <li>Entrega rápida</li>
+          <li>Descuento en suplementos</li>
+          <li>Atención prioritaria</li>
+          <li>Soporte 24/7</li>
+        </ul>
+        <button class="btn-dark">Elegir</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Preguntas Frecuentes</h2>
+    <div class="faq-item">
+      <button class="faq-title">¿Realizan entregas a domicilio?</button>
+      <div class="faq-content">Sí, ofrecemos entregas sin costo en toda la ciudad.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-title">¿Aceptan seguros médicos?</button>
+      <div class="faq-content">Sí, trabajamos con las principales aseguradoras.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-title">¿Tienen atención médica en línea?</button>
+      <div class="faq-content">Contamos con doctores disponibles por videollamada.</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <h4>Farmacia Consuelo</h4>
+        <p>Tu bienestar es nuestra misión.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li>Medicamentos</li>
+          <li>Vitaminas</li>
+          <li>Atención médica</li>
+          <li>Consultas online</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <ul>
+          <li>Contacto</li>
+          <li>Preguntas frecuentes</li>
+          <li>Política de privacidad</li>
+          <li>Términos de servicio</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2025 Farmacia Consuelo - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
